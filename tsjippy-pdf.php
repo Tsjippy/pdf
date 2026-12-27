@@ -5,13 +5,13 @@ namespace TSJIPPY\PDF;
 /**
  * Plugin Name:          Tsjippy PDF
  * Description:          This plugin
- * Version:              10.7.4
+ * Version:              10.7.5
  * Author:               Ewald Harmsen
  * AuthorURI:            harmseninnigeria.nl
  * Requires at least:    6.3
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/pdf
- * Tested:               7.1
+ * Tested:               7.2
  * TextDomain:           tsjippy
  * Requires Plugins:    
  * License: GPLv2 or later
