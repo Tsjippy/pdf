@@ -11,8 +11,8 @@
   "author": "Ewald Harmsen",
   "license": "ISC",
   "devDependencies": {
-    "pdfjs-dist": "^6.3.289",
-    "webpack": "^5.111.1",
-    "webpack-cli": "^7.2.3"
+    "pdfjs-dist": "^6.5.438",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   }
 }
