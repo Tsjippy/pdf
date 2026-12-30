@@ -12,7 +12,7 @@
   "license": "ISC",
   "devDependencies": {
     "pdfjs-dist": "^6.5.438",
-    "webpack": "^5.114.4",
+    "webpack": "^5.114.5",
     "webpack-cli": "^8.0.0"
   }
 }
