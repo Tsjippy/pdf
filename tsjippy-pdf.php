@@ -7,8 +7,8 @@ namespace TSJIPPY\PDF;
  * Description:          This plugin
  * Version:              10.7.6
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/pdf
  * Tested:               7.2
